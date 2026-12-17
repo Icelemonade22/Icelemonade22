@@ -1,10 +1,12 @@
 # Hi, I'm Sulaiman Azman 👋
 
-### Junior Software Engineer | Backend Developer | DevOps Enthusiast
+### Junior DevOps / Cloud Engineer | Backend Developer | Computer Science Graduate
 
-I'm a Computer Science graduate with Upper Second-Class Honours (2:1), interested in building reliable software applications, backend services, and cloud infrastructure.
+I'm a Computer Science graduate with Upper Second-Class Honours (2:1), interested in building reliable software applications, backend services and cloud infrastructure.
 
-I enjoy developing software using Go, Python, JavaScript, and React Native, while exploring cloud technologies, containerization, and application monitoring.
+I have experience developing applications using Go, Python, JavaScript and React Native, and I'm actively strengthening my skills in Linux, Docker, AWS and cloud technologies.
+
+I'm particularly interested in DevOps practices, infrastructure automation, application monitoring and building reliable systems.
 
 ## Technical Skills
 
