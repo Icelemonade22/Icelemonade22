@@ -16,14 +16,14 @@ I'm particularly interested in DevOps practices, infrastructure automation, appl
 - **Backend Development:** REST APIs, JWT Authentication, Webhooks, Structured Logging
 - **Databases:** PostgreSQL, Firebase Cloud Firestore
 - **Mobile Development:** React Native, Expo
-- **Cloud & Platforms:** AWS, Firebase
+- **Cloud & Platforms:** AWS (Fundamentals), Firebase
 
 ## Featured Projects
 
 ### [Linko](https://github.com/Icelemonade22/linko)
 **Go | Docker | Prometheus | Grafana | Jaeger**
 
-A Go-based URL shortener project featuring containerised services, application monitoring and observability. Explores metrics collection, structured logging and distributed tracing.
+A Go-based URL shortener featuring a containerised development environment, application metrics, structured logging and distributed tracing.
 
 ### [NeuroSync](https://github.com/Icelemonade22/neuro-sync)
 **React Native | Expo | Firebase | Google Gemini**
@@ -37,11 +37,11 @@ A mobile animal rescue and adoption platform with role-based experiences for use
 
 ## Currently Learning
 
-- **AWS:** Cloud services, IAM, regional infrastructure and cloud fundamentals.
-- **DevOps:** Containerisation, Docker Compose and Linux administration.
-- **Observability:** Application metrics, monitoring and distributed tracing.
+- **AWS:** Cloud services, IAM and cloud infrastructure fundamentals.
+- **DevOps:** Linux administration, containerisation and deployment workflows.
+- **Observability:** Application monitoring, metrics and distributed tracing.
 - **Backend Engineering:** Go development, REST APIs and backend architecture.
-- **Cloud Infrastructure:** Deployment, infrastructure management and automation.
+- **Cloud Infrastructure:** Infrastructure management and automation.
 
 ## Education
 
