@@ -20,11 +20,6 @@ I'm particularly interested in DevOps practices, infrastructure automation, appl
 
 ## Featured Projects
 
-### [Linko](https://github.com/Icelemonade22/linko)
-**Go | Docker | Prometheus | Grafana | Jaeger**
-
-A Go-based URL shortener featuring a containerised development environment, application metrics, structured logging and distributed tracing.
-
 ### [NeuroSync](https://github.com/Icelemonade22/neuro-sync)
 **React Native | Expo | Firebase | Google Gemini**
 
