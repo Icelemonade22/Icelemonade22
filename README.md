@@ -37,15 +37,19 @@ A mobile animal rescue and adoption platform with role-based experiences for use
 
 ## Currently Learning
 
-- AWS Cloud Services
-- Cloud Infrastructure
-- Backend Engineering
-- DevOps and Observability
+- **AWS:** Cloud services, IAM, regional infrastructure and cloud fundamentals.
+- **DevOps:** Containerisation, Docker Compose and Linux administration.
+- **Observability:** Application metrics, monitoring and distributed tracing.
+- **Backend Engineering:** Go development, REST APIs and backend architecture.
+- **Cloud Infrastructure:** Deployment, infrastructure management and automation.
 
 ## Education
 
-**Bachelor of Science with Honours in Computer Science (2:1)**  
-Coventry University, UK | In collaboration with INTI International College Penang
+**Bachelor of Science with Honours in Computer Science**
+
+**Upper Second-Class Honours (2:1)**  
+Coventry University, United Kingdom  
+Delivered in collaboration with INTI International College Penang
 
 ## Connect With Me
 
